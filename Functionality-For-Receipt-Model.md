@@ -1,5 +1,7 @@
 The added functionality for the application.
 
+# Receipt Model
+
 ## Add receipt
 This menu option gets the user to enter the details of a new receipt.
 
